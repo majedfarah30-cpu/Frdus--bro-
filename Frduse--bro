@@ -1,0 +1,7 @@
+echo "# majedfarah30-cpu" >> README.md 
+git init 
+git add README.md 
+git commit -m "first commit" 
+git branch -M main 
+git remote add origin https://github.com/majedfarah30-cpu/majedfarah30-cpu.git
+ git push -u origin main
